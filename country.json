@@ -1,0 +1,1109 @@
+{
+  "name": "Botswana",
+  "slug": "botswana",
+  "iso2": "BW",
+  "accent": "#6DA9D2",
+  "capital": "Gaborone",
+  "officialName": "Republic of Botswana",
+  "tagline": "Gaborone files of the Boko cabinet, from the Omang to child welfare and basic education",
+  "population": "~2.5 million (2025 estimate)",
+  "departmentsOnline": 18,
+  "languages": [
+    "English",
+    "Setswana"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Child welfare and basic education is a named ministry, separate from higher education",
+    "The Omang and the Botswana Unified Revenue Service are the documents people carry",
+    "Nine districts, including Central District, are the map"
+  ],
+  "priorityServices": [
+    "ministry-of-health",
+    "ministry-of-child-welfare-and-basic-education",
+    "ministry-of-higher-education",
+    "ministry-of-finance",
+    "ministry-for-state-president-defence-and-security",
+    "ministry-of-international-relations"
+  ],
+  "nationalFocus": "Boko cabinet in Gaborone: the Omang, BURS, and child welfare and basic education.",
+  "geo": {
+    "levels": [
+      "District",
+      "Sub-district",
+      "Village"
+    ],
+    "regions": [
+      {
+        "name": "Central District",
+        "districts": [
+          {
+            "name": "Serowe",
+            "areas": [
+              "Serowe",
+              "Palapye"
+            ]
+          },
+          {
+            "name": "Palapye",
+            "areas": [
+              "Palapye",
+              "Serowe"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ghanzi",
+        "districts": [
+          {
+            "name": "Ghanzi",
+            "areas": [
+              "Ghanzi",
+              "Charles Hill"
+            ]
+          },
+          {
+            "name": "Charles Hill",
+            "areas": [
+              "Charles Hill",
+              "Ghanzi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kgalagadi",
+        "districts": [
+          {
+            "name": "Tsabong",
+            "areas": [
+              "Tsabong",
+              "Hukuntsi"
+            ]
+          },
+          {
+            "name": "Hukuntsi",
+            "areas": [
+              "Hukuntsi",
+              "Tsabong"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kgatleng",
+        "districts": [
+          {
+            "name": "Mochudi",
+            "areas": [
+              "Mochudi",
+              "Bokaa"
+            ]
+          },
+          {
+            "name": "Bokaa",
+            "areas": [
+              "Bokaa",
+              "Mochudi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kweneng",
+        "districts": [
+          {
+            "name": "Molepolole",
+            "areas": [
+              "Molepolole",
+              "Mogoditshane"
+            ]
+          },
+          {
+            "name": "Mogoditshane",
+            "areas": [
+              "Mogoditshane",
+              "Molepolole"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "North-East",
+        "districts": [
+          {
+            "name": "Masunga",
+            "areas": [
+              "Masunga",
+              "Francistown"
+            ]
+          },
+          {
+            "name": "Francistown",
+            "areas": [
+              "Francistown",
+              "Masunga"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "North-West",
+        "districts": [
+          {
+            "name": "Maun",
+            "areas": [
+              "Maun",
+              "Gumare"
+            ]
+          },
+          {
+            "name": "Gumare",
+            "areas": [
+              "Gumare",
+              "Maun"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "South-East",
+        "districts": [
+          {
+            "name": "Gaborone",
+            "areas": [
+              "Gaborone",
+              "Ramotswa"
+            ]
+          },
+          {
+            "name": "Ramotswa",
+            "areas": [
+              "Ramotswa",
+              "Gaborone"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Southern",
+        "districts": [
+          {
+            "name": "Kanye",
+            "areas": [
+              "Kanye",
+              "Jwaneng"
+            ]
+          },
+          {
+            "name": "Jwaneng",
+            "areas": [
+              "Jwaneng",
+              "Kanye"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is head of state and head of government, elected by the National Assembly, and appoints the cabinet.",
+  "executive": "Verified 2 December 2026: President Duma Boko, sworn on 1 November 2024 after the Umbrella for Democratic Change ended 58 years of BDP rule. Vice President and Minister of Finance Ndaba Gaolathe. Stephen Modise holds health. Nono Kgafela-Mokoka holds child welfare and basic education.",
+  "repoDescription": "Botswana portal for Duma Boko's Gaborone cabinet: the Omang, BURS, and the child welfare and basic education ministry. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Boko_cabinet",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health",
+      "name": "Ministry of Health",
+      "description": "Stephen Modise has been minister of health since 11 November 2024. Public hospitals and the health card are this ministry.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Health card",
+          "description": "Health card is filed with Ministry of Health. Stephen Modise has been minister of health since 11 November 2024. Public hospitals and the health card are this ministry."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Hospital referral is filed with Ministry of Health. Stephen Modise has been minister of health since 11 November 2024. Public hospitals and the health card are this ministry."
+        },
+        {
+          "name": "Vaccination record",
+          "description": "Vaccination record is filed with Ministry of Health. Stephen Modise has been minister of health since 11 November 2024. Public hospitals and the health card are this ministry."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the Health card file, so Ministry of Health sends the applicant back.",
+        "Hospital referral slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination record was issued without the stamp Ministry of Health requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry of Health will not open a Health card file from a phone photo alone.",
+        "Keep the stamped receipt for Hospital referral with the Omang until Ministry of Health marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Health card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Health card",
+              "body": "Stephen Modise has been minister of health since 11 November 2024. Public hospitals and the health card are this ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the Health card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Health card receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-child-welfare-and-basic-education",
+      "name": "Ministry of Child Welfare and Basic Education",
+      "description": "Nono Kgafela-Mokoka holds child welfare and basic education. Primary schools and child-welfare files start here, not at higher education.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Primary school enrolment",
+          "description": "Primary school enrolment is filed with Ministry of Child Welfare and Basic Education. Nono Kgafela-Mokoka holds child welfare and basic education. Primary schools and child-welfare files start here, not at higher education."
+        },
+        {
+          "name": "Child welfare file",
+          "description": "Child welfare file is filed with Ministry of Child Welfare and Basic Education. Nono Kgafela-Mokoka holds child welfare and basic education. Primary schools and child-welfare files start here, not at higher education."
+        },
+        {
+          "name": "Teacher appointment",
+          "description": "Teacher appointment is filed with Ministry of Child Welfare and Basic Education. Nono Kgafela-Mokoka holds child welfare and basic education. Primary schools and child-welfare files start here, not at higher education."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the Primary school enrolment file, so Ministry of Child Welfare and Basic Education sends the applicant back.",
+        "Child welfare file slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher appointment was issued without the stamp Ministry of Child Welfare and Basic Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry of Child Welfare and Basic Education will not open a Primary school enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Child welfare file with the Omang until Ministry of Child Welfare and Basic Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Primary school enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Primary school enrolment",
+              "body": "Nono Kgafela-Mokoka holds child welfare and basic education. Primary schools and child-welfare files start here, not at higher education. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the Primary school enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Primary school enrolment receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-higher-education",
+      "name": "Ministry of Higher Education",
+      "description": "Higher education is a separate ministry from child welfare and basic education in the Boko cabinet.",
+      "icon": "University",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "University admission",
+          "description": "University admission is filed with Ministry of Higher Education. Higher education is a separate ministry from child welfare and basic education in the Boko cabinet."
+        },
+        {
+          "name": "Bursary file",
+          "description": "Bursary file is filed with Ministry of Higher Education. Higher education is a separate ministry from child welfare and basic education in the Boko cabinet."
+        },
+        {
+          "name": "Diploma recognition",
+          "description": "Diploma recognition is filed with Ministry of Higher Education. Higher education is a separate ministry from child welfare and basic education in the Boko cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the University admission file, so Ministry of Higher Education sends the applicant back.",
+        "Bursary file slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Diploma recognition was issued without the stamp Ministry of Higher Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry of Higher Education will not open a University admission file from a phone photo alone.",
+        "Keep the stamped receipt for Bursary file with the Omang until Ministry of Higher Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File University admission",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for University admission",
+              "body": "Higher education is a separate ministry from child welfare and basic education in the Boko cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the University admission form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the University admission receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "Ndaba Gaolathe is vice president and minister of finance. The Botswana Unified Revenue Service collects tax.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "BURS tax return",
+          "description": "BURS tax return is filed with Ministry of Finance. Ndaba Gaolathe is vice president and minister of finance. The Botswana Unified Revenue Service collects tax."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is filed with Ministry of Finance. Ndaba Gaolathe is vice president and minister of finance. The Botswana Unified Revenue Service collects tax."
+        },
+        {
+          "name": "Tax clearance",
+          "description": "Tax clearance is filed with Ministry of Finance. Ndaba Gaolathe is vice president and minister of finance. The Botswana Unified Revenue Service collects tax."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the BURS tax return file, so Ministry of Finance sends the applicant back.",
+        "Customs declaration slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Tax clearance was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry of Finance will not open a BURS tax return file from a phone photo alone.",
+        "Keep the stamped receipt for Customs declaration with the Omang until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File BURS tax return",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for BURS tax return",
+              "body": "Ndaba Gaolathe is vice president and minister of finance. The Botswana Unified Revenue Service collects tax. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the BURS tax return form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the BURS tax return receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-for-state-president-defence-and-security",
+      "name": "Ministry for State President, Defence and Security",
+      "description": "Duma Boko holds the presidency with defence and security. Moeti Mohwasa is minister in that office.",
+      "icon": "Shield",
+      "accent": "#0F172A",
+      "services": [
+        {
+          "name": "Omang query pointer",
+          "description": "Omang query pointer is filed with Ministry for State President, Defence and Security. Duma Boko holds the presidency with defence and security. Moeti Mohwasa is minister in that office."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Ministry for State President, Defence and Security. Duma Boko holds the presidency with defence and security. Moeti Mohwasa is minister in that office."
+        },
+        {
+          "name": "Security vetting",
+          "description": "Security vetting is filed with Ministry for State President, Defence and Security. Duma Boko holds the presidency with defence and security. Moeti Mohwasa is minister in that office."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the Omang query pointer file, so Ministry for State President, Defence and Security sends the applicant back.",
+        "Defence clearance slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Security vetting was issued without the stamp Ministry for State President, Defence and Security requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry for State President, Defence and Security will not open a Omang query pointer file from a phone photo alone.",
+        "Keep the stamped receipt for Defence clearance with the Omang until Ministry for State President, Defence and Security marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Omang query pointer",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Omang query pointer",
+              "body": "Duma Boko holds the presidency with defence and security. Moeti Mohwasa is minister in that office. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the Omang query pointer form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Omang query pointer receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-international-relations",
+      "name": "Ministry of International Relations",
+      "description": "Phenyo Butale holds international relations. Passports and consular papers start here.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Passport application",
+          "description": "Passport application is filed with Ministry of International Relations. Phenyo Butale holds international relations. Passports and consular papers start here."
+        },
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Ministry of International Relations. Phenyo Butale holds international relations. Passports and consular papers start here."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is filed with Ministry of International Relations. Phenyo Butale holds international relations. Passports and consular papers start here."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the Passport application file, so Ministry of International Relations sends the applicant back.",
+        "Consular registration slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Document legalisation was issued without the stamp Ministry of International Relations requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry of International Relations will not open a Passport application file from a phone photo alone.",
+        "Keep the stamped receipt for Consular registration with the Omang until Ministry of International Relations marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Passport application",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Passport application",
+              "body": "Phenyo Butale holds international relations. Passports and consular papers start here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the Passport application form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Passport application receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-lands-and-agriculture",
+      "name": "Ministry of Lands and Agriculture",
+      "description": "Lands and agriculture are one minister, covering tribal land and farms. Residents open the file in Gaborone and must show the Omang.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Land board application",
+          "description": "Land board application is filed with Ministry of Lands and Agriculture. Lands and agriculture are one minister, covering tribal land and farms. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Farmer registration",
+          "description": "Farmer registration is filed with Ministry of Lands and Agriculture. Lands and agriculture are one minister, covering tribal land and farms. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Agricultural subsidy",
+          "description": "Agricultural subsidy is filed with Ministry of Lands and Agriculture. Lands and agriculture are one minister, covering tribal land and farms. Residents open the file in Gaborone and must show the Omang."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the Land board application file, so Ministry of Lands and Agriculture sends the applicant back.",
+        "Farmer registration slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Agricultural subsidy was issued without the stamp Ministry of Lands and Agriculture requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry of Lands and Agriculture will not open a Land board application file from a phone photo alone.",
+        "Keep the stamped receipt for Farmer registration with the Omang until Ministry of Lands and Agriculture marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Land board application",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Land board application",
+              "body": "Lands and agriculture are one minister, covering tribal land and farms. Residents open the file in Gaborone and must show the Omang. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the Land board application form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Land board application receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-youth-and-gender-affairs",
+      "name": "Ministry of Youth and Gender Affairs",
+      "description": "Youth and gender affairs is its own ministry in this cabinet. Residents open the file in Gaborone and must show the Omang.",
+      "icon": "Users",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Youth programme",
+          "description": "Youth programme is filed with Ministry of Youth and Gender Affairs. Youth and gender affairs is its own ministry in this cabinet. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Gender affairs complaint",
+          "description": "Gender affairs complaint is filed with Ministry of Youth and Gender Affairs. Youth and gender affairs is its own ministry in this cabinet. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Club registration",
+          "description": "Club registration is filed with Ministry of Youth and Gender Affairs. Youth and gender affairs is its own ministry in this cabinet. Residents open the file in Gaborone and must show the Omang."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the Youth programme file, so Ministry of Youth and Gender Affairs sends the applicant back.",
+        "Gender affairs complaint slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Club registration was issued without the stamp Ministry of Youth and Gender Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry of Youth and Gender Affairs will not open a Youth programme file from a phone photo alone.",
+        "Keep the stamped receipt for Gender affairs complaint with the Omang until Ministry of Youth and Gender Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Youth programme",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Youth programme",
+              "body": "Youth and gender affairs is its own ministry in this cabinet. Residents open the file in Gaborone and must show the Omang. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the Youth programme form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Youth programme receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice-and-correctional-services",
+      "name": "Ministry of Justice and Correctional Services",
+      "description": "Justice and correctional services are one ministry. Residents open the file in Gaborone and must show the Omang.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Criminal record",
+          "description": "Criminal record is filed with Ministry of Justice and Correctional Services. Justice and correctional services are one ministry. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Prison visit permit",
+          "description": "Prison visit permit is filed with Ministry of Justice and Correctional Services. Justice and correctional services are one ministry. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Court document copy",
+          "description": "Court document copy is filed with Ministry of Justice and Correctional Services. Justice and correctional services are one ministry. Residents open the file in Gaborone and must show the Omang."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the Criminal record file, so Ministry of Justice and Correctional Services sends the applicant back.",
+        "Prison visit permit slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Court document copy was issued without the stamp Ministry of Justice and Correctional Services requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry of Justice and Correctional Services will not open a Criminal record file from a phone photo alone.",
+        "Keep the stamped receipt for Prison visit permit with the Omang until Ministry of Justice and Correctional Services marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Criminal record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Criminal record",
+              "body": "Justice and correctional services are one ministry. Residents open the file in Gaborone and must show the Omang. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the Criminal record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Criminal record receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-local-government-and-traditional-affairs",
+      "name": "Ministry of Local Government and Traditional Affairs",
+      "description": "Local government is paired with traditional affairs. The kgotla certificate is a real paper in a village file.",
+      "icon": "Landmark",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "Kgotla certificate",
+          "description": "Kgotla certificate is filed with Ministry of Local Government and Traditional Affairs. Local government is paired with traditional affairs. The kgotla certificate is a real paper in a village file."
+        },
+        {
+          "name": "Council bill",
+          "description": "Council bill is filed with Ministry of Local Government and Traditional Affairs. Local government is paired with traditional affairs. The kgotla certificate is a real paper in a village file."
+        },
+        {
+          "name": "Village plot query",
+          "description": "Village plot query is filed with Ministry of Local Government and Traditional Affairs. Local government is paired with traditional affairs. The kgotla certificate is a real paper in a village file."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the Kgotla certificate file, so Ministry of Local Government and Traditional Affairs sends the applicant back.",
+        "Council bill slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Village plot query was issued without the stamp Ministry of Local Government and Traditional Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry of Local Government and Traditional Affairs will not open a Kgotla certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Council bill with the Omang until Ministry of Local Government and Traditional Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Kgotla certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Kgotla certificate",
+              "body": "Local government is paired with traditional affairs. The kgotla certificate is a real paper in a village file. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the Kgotla certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Kgotla certificate receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-minerals-and-energy",
+      "name": "Ministry of Minerals and Energy",
+      "description": "Minerals and energy are one minister. Diamond and power files sit here. Residents open the file in Gaborone and must show the Omang.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "Mineral licence query",
+          "description": "Mineral licence query is filed with Ministry of Minerals and Energy. Minerals and energy are one minister. Diamond and power files sit here. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Electricity account",
+          "description": "Electricity account is filed with Ministry of Minerals and Energy. Minerals and energy are one minister. Diamond and power files sit here. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Energy permit",
+          "description": "Energy permit is filed with Ministry of Minerals and Energy. Minerals and energy are one minister. Diamond and power files sit here. Residents open the file in Gaborone and must show the Omang."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the Mineral licence query file, so Ministry of Minerals and Energy sends the applicant back.",
+        "Electricity account slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Energy permit was issued without the stamp Ministry of Minerals and Energy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry of Minerals and Energy will not open a Mineral licence query file from a phone photo alone.",
+        "Keep the stamped receipt for Electricity account with the Omang until Ministry of Minerals and Energy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Mineral licence query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Mineral licence query",
+              "body": "Minerals and energy are one minister. Diamond and power files sit here. Residents open the file in Gaborone and must show the Omang. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the Mineral licence query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Mineral licence query receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-communications-and-innovation",
+      "name": "Ministry of Communications and Innovation",
+      "description": "Communications and innovation cover telecoms and digital government. Residents open the file in Gaborone and must show the Omang.",
+      "icon": "Radio",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "SIM registration query",
+          "description": "SIM registration query is filed with Ministry of Communications and Innovation. Communications and innovation cover telecoms and digital government. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Telecom complaint",
+          "description": "Telecom complaint is filed with Ministry of Communications and Innovation. Communications and innovation cover telecoms and digital government. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Digital service account",
+          "description": "Digital service account is filed with Ministry of Communications and Innovation. Communications and innovation cover telecoms and digital government. Residents open the file in Gaborone and must show the Omang."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the SIM registration query file, so Ministry of Communications and Innovation sends the applicant back.",
+        "Telecom complaint slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Digital service account was issued without the stamp Ministry of Communications and Innovation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry of Communications and Innovation will not open a SIM registration query file from a phone photo alone.",
+        "Keep the stamped receipt for Telecom complaint with the Omang until Ministry of Communications and Innovation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SIM registration query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for SIM registration query",
+              "body": "Communications and innovation cover telecoms and digital government. Residents open the file in Gaborone and must show the Omang. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the SIM registration query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the SIM registration query receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-environment-and-tourism",
+      "name": "Ministry of Environment and Tourism",
+      "description": "Environment and tourism are one minister. Residents open the file in Gaborone and must show the Omang.",
+      "icon": "Trees",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Park permit",
+          "description": "Park permit is filed with Ministry of Environment and Tourism. Environment and tourism are one minister. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Environmental clearance",
+          "description": "Environmental clearance is filed with Ministry of Environment and Tourism. Environment and tourism are one minister. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Hotel licence",
+          "description": "Hotel licence is filed with Ministry of Environment and Tourism. Environment and tourism are one minister. Residents open the file in Gaborone and must show the Omang."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the Park permit file, so Ministry of Environment and Tourism sends the applicant back.",
+        "Environmental clearance slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Hotel licence was issued without the stamp Ministry of Environment and Tourism requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry of Environment and Tourism will not open a Park permit file from a phone photo alone.",
+        "Keep the stamped receipt for Environmental clearance with the Omang until Ministry of Environment and Tourism marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Park permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Park permit",
+              "body": "Environment and tourism are one minister. Residents open the file in Gaborone and must show the Omang. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the Park permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Park permit receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-labour-and-home-affairs",
+      "name": "Ministry of Labour and Home Affairs",
+      "description": "Labour and home affairs hold the Omang and work permits. Residents open the file in Gaborone and must show the Omang.",
+      "icon": "Home",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Omang application",
+          "description": "Omang application is filed with Ministry of Labour and Home Affairs. Labour and home affairs hold the Omang and work permits. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Work permit",
+          "description": "Work permit is filed with Ministry of Labour and Home Affairs. Labour and home affairs hold the Omang and work permits. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "Labour complaint is filed with Ministry of Labour and Home Affairs. Labour and home affairs hold the Omang and work permits. Residents open the file in Gaborone and must show the Omang."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the Omang application file, so Ministry of Labour and Home Affairs sends the applicant back.",
+        "Work permit slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Labour complaint was issued without the stamp Ministry of Labour and Home Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry of Labour and Home Affairs will not open a Omang application file from a phone photo alone.",
+        "Keep the stamped receipt for Work permit with the Omang until Ministry of Labour and Home Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Omang application",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Omang application",
+              "body": "Labour and home affairs hold the Omang and work permits. Residents open the file in Gaborone and must show the Omang. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the Omang application form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Omang application receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-sports-and-arts",
+      "name": "Ministry of Sports and Arts",
+      "description": "Sports and arts are one ministry, separate from youth and gender. Residents open the file in Gaborone and must show the Omang.",
+      "icon": "Users",
+      "accent": "#0369A1",
+      "services": [
+        {
+          "name": "Federation recognition",
+          "description": "Federation recognition is filed with Ministry of Sports and Arts. Sports and arts are one ministry, separate from youth and gender. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Arts grant",
+          "description": "Arts grant is filed with Ministry of Sports and Arts. Sports and arts are one ministry, separate from youth and gender. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Event permit",
+          "description": "Event permit is filed with Ministry of Sports and Arts. Sports and arts are one ministry, separate from youth and gender. Residents open the file in Gaborone and must show the Omang."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the Federation recognition file, so Ministry of Sports and Arts sends the applicant back.",
+        "Arts grant slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Event permit was issued without the stamp Ministry of Sports and Arts requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry of Sports and Arts will not open a Federation recognition file from a phone photo alone.",
+        "Keep the stamped receipt for Arts grant with the Omang until Ministry of Sports and Arts marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Federation recognition",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Federation recognition",
+              "body": "Sports and arts are one ministry, separate from youth and gender. Residents open the file in Gaborone and must show the Omang. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the Federation recognition form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Federation recognition receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-trade-and-entrepreneurship",
+      "name": "Ministry of Trade and Entrepreneurship",
+      "description": "Trade and entrepreneurship register companies. Tax stays with BURS. Residents open the file in Gaborone and must show the Omang.",
+      "icon": "Briefcase",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Company registration",
+          "description": "Company registration is filed with Ministry of Trade and Entrepreneurship. Trade and entrepreneurship register companies. Tax stays with BURS. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Trade licence",
+          "description": "Trade licence is filed with Ministry of Trade and Entrepreneurship. Trade and entrepreneurship register companies. Tax stays with BURS. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Entrepreneurship grant",
+          "description": "Entrepreneurship grant is filed with Ministry of Trade and Entrepreneurship. Trade and entrepreneurship register companies. Tax stays with BURS. Residents open the file in Gaborone and must show the Omang."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the Company registration file, so Ministry of Trade and Entrepreneurship sends the applicant back.",
+        "Trade licence slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Entrepreneurship grant was issued without the stamp Ministry of Trade and Entrepreneurship requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry of Trade and Entrepreneurship will not open a Company registration file from a phone photo alone.",
+        "Keep the stamped receipt for Trade licence with the Omang until Ministry of Trade and Entrepreneurship marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Company registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Company registration",
+              "body": "Trade and entrepreneurship register companies. Tax stays with BURS. Residents open the file in Gaborone and must show the Omang. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the Company registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Company registration receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-transport-and-infrastructure",
+      "name": "Ministry of Transport and Infrastructure",
+      "description": "Transport and infrastructure cover roads and vehicle papers. Residents open the file in Gaborone and must show the Omang.",
+      "icon": "Bus",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Driving licence",
+          "description": "Driving licence is filed with Ministry of Transport and Infrastructure. Transport and infrastructure cover roads and vehicle papers. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Road report",
+          "description": "Road report is filed with Ministry of Transport and Infrastructure. Transport and infrastructure cover roads and vehicle papers. Residents open the file in Gaborone and must show the Omang."
+        },
+        {
+          "name": "Vehicle fitness card",
+          "description": "Vehicle fitness card is filed with Ministry of Transport and Infrastructure. Transport and infrastructure cover roads and vehicle papers. Residents open the file in Gaborone and must show the Omang."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the Driving licence file, so Ministry of Transport and Infrastructure sends the applicant back.",
+        "Road report slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vehicle fitness card was issued without the stamp Ministry of Transport and Infrastructure requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry of Transport and Infrastructure will not open a Driving licence file from a phone photo alone.",
+        "Keep the stamped receipt for Road report with the Omang until Ministry of Transport and Infrastructure marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Driving licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Driving licence",
+              "body": "Transport and infrastructure cover roads and vehicle papers. Residents open the file in Gaborone and must show the Omang. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the Driving licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Driving licence receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-water-and-human-settlement",
+      "name": "Ministry of Water and Human Settlement",
+      "description": "Water and human settlement are one minister, covering water accounts and housing plots.",
+      "icon": "Anchor",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Water connection",
+          "description": "Water connection is filed with Ministry of Water and Human Settlement. Water and human settlement are one minister, covering water accounts and housing plots."
+        },
+        {
+          "name": "Housing application",
+          "description": "Housing application is filed with Ministry of Water and Human Settlement. Water and human settlement are one minister, covering water accounts and housing plots."
+        },
+        {
+          "name": "Settlement plot query",
+          "description": "Settlement plot query is filed with Ministry of Water and Human Settlement. Water and human settlement are one minister, covering water accounts and housing plots."
+        }
+      ],
+      "commonIssues": [
+        "The Omang spelling does not match the Water connection file, so Ministry of Water and Human Settlement sends the applicant back.",
+        "Housing application slots in Gaborone fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Settlement plot query was issued without the stamp Ministry of Water and Human Settlement requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Omang. Ministry of Water and Human Settlement will not open a Water connection file from a phone photo alone.",
+        "Keep the stamped receipt for Housing application with the Omang until Ministry of Water and Human Settlement marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Water connection",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Water connection",
+              "body": "Water and human settlement are one minister, covering water accounts and housing plots. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Omang to the form",
+              "body": "The name and number on the Omang must match the Water connection form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Water connection receipt before you leave Gaborone. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
